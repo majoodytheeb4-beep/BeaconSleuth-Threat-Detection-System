@@ -1,0 +1,20 @@
+2026-05-15 08:59:00,620 - INFO - Scanning IP: 10.0.0.5
+2026-05-15 08:59:00,630 - INFO - 'std_iat'
+2026-05-15 08:59:13,543 - INFO - Scanning IP: 192.163.1.1
+2026-05-15 08:59:22,503 - INFO - Scanning IP: 10.0.0.5
+2026-05-15 08:59:22,510 - INFO - 'std_iat'
+2026-05-15 08:59:31,032 - INFO - Scanning IP: 10.0.0.1
+2026-05-15 08:59:31,040 - INFO - 'std_iat'
+2026-05-15 09:00:56,068 - INFO - Scanning IP: 10.0.0.5
+2026-05-15 09:00:56,078 - INFO - Object of type Decimal is not JSON serializable
+2026-05-15 09:03:49,579 - INFO - Scanning IP: 10.0.0.5
+2026-05-15 09:03:49,586 - INFO - Scan completed
+2026-05-15 09:04:08,464 - INFO - Scanning IP: 192.163.1.1
+2026-05-15 09:04:17,182 - INFO - Scanning IP: 10.0.0.5
+2026-05-15 09:04:17,191 - INFO - Scan completed
+2026-05-15 10:14:15,653 - INFO - Scanning IP: 10.0.0.5
+2026-05-15 10:14:15,663 - INFO - Scan completed
+2026-05-15 13:23:38,069 - INFO - Scanning IP: 10.0.0.5
+2026-05-15 13:23:38,078 - INFO - 'EDecimal' object is not subscriptable
+2026-05-15 13:28:18,888 - INFO - Scanning IP: 10.0.0.5
+2026-05-15 13:28:18,894 - INFO - 'EDecimal' object is not subscriptable

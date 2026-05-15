@@ -1,0 +1,11 @@
+[
+    {
+        "src": "10.0.0.5",
+        "dst": "10.0.0.1",
+        "packets": 10,
+        "mean_iat": 30.0,
+        "std_iat": 0.0,
+        "score": 0.9,
+        "label": "HIGH"
+    }
+]

@@ -1,0 +1,13 @@
+[
+    {
+        "src": "10.0.0.5",
+        "dst": "10.0.0.1",
+        "packets": 12,
+        "mean_iat": 30.0,
+        "std_iat": 0.0,
+        "autocorr": 1.0,
+        "entropy": 0.0909,
+        "score": 1.0,
+        "label": "HIGH"
+    }
+]
